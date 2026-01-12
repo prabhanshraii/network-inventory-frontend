@@ -1,0 +1,29 @@
+.sidebar {
+  width: 260px;
+  background: var(--bg-sidebar);
+  margin-bottom: 14px; 
+  color: var(--text-primary);
+  padding: 24px 18px;
+  border-right: 1px solid var(--border);
+}
+
+.sidebar h3 {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  margin-bottom: 8px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #262b30;
+  color: var(--accent);
+}
